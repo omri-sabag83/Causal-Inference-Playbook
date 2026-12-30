@@ -14,7 +14,7 @@ The program, progress table and per-module detail are in
 | 1 | `01_potential_outcomes.ipynb` | Potential outcomes, ATE / ATT / ATC, naive difference = effect + selection bias | NSW + PSID |
 | 2 | `02_dags.ipynb` | DAGs: confounders, mediators, colliders, good and bad controls | Made-up numbers + NSW + PSID |
 | 3 | `03_regression_adjustment.ipynb` | Regression adjustment for the ATT, formula shape, extrapolation | Made-up numbers + NSW + PSID + CPS |
-| 4 | `04_matching.ipynb` | Propensity score matching, overlap, balance checks, matching vs regression | NSW + PSID + CPS |
+| 4 | `04_matching.ipynb` | Propensity score matching, overlap, balance checks, matching vs. regression | NSW + PSID + CPS |
 | 5 | `05_weighting.ipynb` | Inverse probability weighting, where the weight goes, doubly robust | NSW + PSID + CPS |
 | 6 | `06_difference_in_differences.ipynb` | DiD, parallel trends checked against the lottery, DiD with weighting, laws passed in different years | NSW + PSID + CPS + castle-doctrine state panel |
 | 7 | `07_instrumental_variables.ipynb` | Instrumental variables, 2SLS, the F-statistic for instrument strength, the no-other-way rule | Card (1995) college proximity |

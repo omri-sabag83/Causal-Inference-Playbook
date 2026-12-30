@@ -70,7 +70,7 @@ real numbers, and key takeaways. Findings are tagged Observation / Hypothesis
 
 ## <u>Module 1 — Potential Outcomes Framework</u>
 
-**Overlap:** recap + pointer. The counterfactual idea and a confounded vs
+**Overlap:** recap + pointer. The counterfactual idea and a confounded vs.
 randomized simulation are in
 [A/B Testing Playbook, Module 1](https://github.com/omri-sabag83/A-B-Testing-Playbook/blob/main/01_foundations_causal_inference.ipynb).
 This module adds the formal notation and puts real numbers on it.
@@ -112,7 +112,7 @@ method's assumptions cannot be stated.
 - [Causal Inference: The Mixtape, ch. 3 "Potential Outcomes and Randomization"](https://mixtape.scunning.com/03-potential_outcomes_and_randomization)
   (Scott Cunningham, ~45 min, verified): the notation, the decomposition and SUTVA.
 - [The Effect, ch. 10 "Treatment Effects"](https://theeffectbook.net/ch-TreatmentEffects.html)
-  (Nick Huntington-Klein, ~30 min, verified): ATE vs ATT and heterogeneous effects.
+  (Nick Huntington-Klein, ~30 min, verified): ATE vs. ATT and heterogeneous effects.
 - [NSW data page](https://users.nber.org/~rdehejia/nswdata2.html) (Rajeev
   Dehejia, verified): the data source, its licence and the papers to cite.
 
@@ -148,7 +148,7 @@ which columns to adjust for, before any number is computed.
 1. Three small examples on made-up numbers with a known true effect, one
    per shape: adjusting helps for the confounder and hurts for the mediator
    and the collider.
-2. NSW (National Supported Work) job-training data vs the PSID (Panel Study
+2. NSW (National Supported Work) job-training data vs. the PSID (Panel Study
    of Income Dynamics) survey men, real data: adjusting for more and more
    confounders moves the naive gap (a plain comparison of the two groups),
    (−$15,204.8), toward the experiment's $1,794.3,
@@ -200,7 +200,7 @@ check where its answer comes from.
 **Worked example**
 1. Seven men on made-up numbers: the three steps by hand, and how the answer
    changes when the formula's guess beyond the data is wrong.
-2. NSW (National Supported Work) job-training data vs the PSID (Panel Study
+2. NSW (National Supported Work) job-training data vs. the PSID (Panel Study
    of Income Dynamics) men: regression adjustment with all 8 "before"
    columns, with a 95% confidence interval.
 3. The same 8 columns in four reasonable formula shapes, a check of each
@@ -244,10 +244,10 @@ see each match. So it shows plainly how alike the groups were made, and which
 treated men had nobody like them.
 
 **Worked example**
-1. NSW (National Supported Work) job-training data vs the PSID (Panel Study
+1. NSW (National Supported Work) job-training data vs. the PSID (Panel Study
    of Income Dynamics) men: the score, the matches, the balance check and
    the effect estimate, with a 95% confidence interval.
-2. Matching vs regression adjustment on the same data, and why they
+2. Matching vs. regression adjustment on the same data, and why they
    differ.
 
 **Resources**
@@ -303,7 +303,7 @@ either of its two formulas is right, and its correction shows when the
 earnings formula is wrong.
 
 **Worked example**
-1. NSW (National Supported Work) job-training data vs the PSID (Panel Study
+1. NSW (National Supported Work) job-training data vs. the PSID (Panel Study
    of Income Dynamics) men: the weights, where they go, the balance check
    and the effect estimate, with a 95% confidence interval.
 2. Doubly robust on the same data, next to regression adjustment and
@@ -368,7 +368,7 @@ which usually can't be checked directly after the change. So the analyst
 has to know when parallel trends is likely to fail.
 
 **Worked example**
-1. NSW (National Supported Work) job-training data vs the PSID (Panel Study
+1. NSW (National Supported Work) job-training data vs. the PSID (Panel Study
    of Income Dynamics) men: DiD from 1975 to 1978, the before-program check,
    and a check of parallel trends against the applicants a lottery kept out
    of the program.
